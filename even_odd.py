@@ -7,5 +7,10 @@ else:
 
 
 Output:
+Example 1:
+Enter a number: 10
+Even number
+
+Example 2:
 Enter a number: 11 
 Odd number
