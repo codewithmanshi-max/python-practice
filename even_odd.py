@@ -7,5 +7,5 @@ else:
 
 
 Output:
-Enter a number:11 
+Enter a number: 11 
 Odd number
